@@ -13,6 +13,8 @@ a minor version may change how commands behave.
   Fixed by Muhammad Usama (@MUHAMMADUSAMA64874) in #100.
 
 ### Added
+- A clue that names the variable when a shell says it is not set, for bash,
+  dash, zsh and BusyBox messages (#102).
 - Clues for missing Python and Node packages, including scoped Node packages.
   Thanks to @tanishkavg08-ui, in #144.
 - A clue when a program may be damaged or built for another processor or
